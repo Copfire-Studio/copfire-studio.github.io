@@ -3,171 +3,174 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Copfire Studio — 独立开发工作室 · copfire.com.cn</title>
-  <meta name="description" content="Copfire Studio 是一个独立开发工作室，专注 Android 与 AI 方向的小工具：开源、轻量、可自己构建。作品以 MIT 协议开源。">
+  <title>Copfire Studio — 点燃创意，构建世界</title>
+  <meta name="description" content="Copfire Studio 是一家由热情驱动的小型工作室，专注 Minecraft 服务端插件与 Web 全栈开发，重视长期投入、开源与分享。">
   <meta name="theme-color" content="#151517" id="metaTheme">
-  <meta property="og:title" content="Copfire Studio — 独立开发工作室">
-  <meta property="og:description" content="专注 Android 与 AI 方向小工具的独立开发工作室，作品以 MIT 协议开源。">
+  <meta property="og:title" content="Copfire Studio — 点燃创意，构建世界">
+  <meta property="og:description" content="小型、热情驱动的工作室，专注 Minecraft 服务端插件与 Web 全栈开发。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://copfire.com.cn/">
   <meta property="og:image" content="https://copfire.com.cn/assets/img/icon-512.png">
   <link rel="canonical" href="https://copfire.com.cn/">
-  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" href="assets/img/icon-32.png">
+  <link rel="icon" href="assets/img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
   <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-  <link rel="stylesheet" href="assets/style.css?v=20261227b">
+  <link rel="stylesheet" href="assets/style.css?v=20261227c">
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
 
-  <header class="site-header">
+  <header class="site-header" id="top">
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="Copfire Studio 首页">
-        <img class="logo-for-dark" src="assets/img/copfire-logo-light.png" alt="Copfire Studio" width="112" height="36">
-        <img class="logo-for-light" src="assets/img/copfire-logo-dark.png" alt="Copfire Studio" width="112" height="36">
+        <img class="logo-for-dark" src="assets/img/copfire-logo-light.png" alt="Copfire Studio" height="32">
+        <img class="logo-for-light" src="assets/img/copfire-logo-dark.png" alt="Copfire Studio" height="32">
       </a>
       <nav class="nav" aria-label="页面导航">
         <a href="#about">关于</a>
         <a href="#principles">原则</a>
-        <a href="#work">在做的事</a>
+        <a href="#work">项目</a>
         <a href="#contact">联系</a>
       </nav>
       <div class="header-right">
-        <button class="icon-btn" id="themeToggle" type="button" aria-label="切换深色 / 浅色外观" title="切换深色 / 浅色">
-          <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-          <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="切换深色 / 浅色主题">
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.6 8.6 0 019.8 3.5a8.6 8.6 0 1010.7 10.7z"/></svg>
         </button>
-        <a class="btn btn-primary btn-sm" href="https://github.com/Copfire-Studio" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/Copfire-Studio" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 015.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg>
+          GitHub
+        </a>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- 首屏 -->
-    <section class="hero" id="top">
+    <section class="hero">
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="wrap hero-inner">
-        <div class="badge"><span class="dot"></span> Copfire Studio · 独立开发工作室</div>
-        <div class="studio-mark" aria-hidden="true">
-          <img class="logo-for-dark" src="assets/img/copfire-mark-light.png" alt="">
-          <img class="logo-for-light" src="assets/img/copfire-mark-dark.png" alt="">
+        <span class="badge"><span class="dot"></span>Copfire Studio · 独立开发工作室</span>
+        <div class="studio-mark">
+          <img class="logo-for-dark" src="assets/img/copfire-mark-light.png" alt="" width="86" height="86">
+          <img class="logo-for-light" src="assets/img/copfire-mark-dark.png" alt="" width="86" height="86">
         </div>
-        <h1>做小工具，<br><span class="grad">做到自己天天用</span></h1>
-        <p class="lede">Copfire Studio 是一个独立开发工作室，专注 Android 与 AI 方向的小工具。不追热点、不堆功能，把每一处细节自己写、自己用，再把它们开源出来。</p>
+        <h1>点燃创意，<br><span class="grad">构建世界</span></h1>
+        <p class="hero-en">Ignite ideas. Build worlds.</p>
+        <p class="lede">Copfire Studio 是一家由热情驱动的小型工作室，专注于 <b>Minecraft 服务端插件</b> 与 <b>Web 全栈开发</b>。我们因共同兴趣而协作，致力于把创意变成可运行、可使用、可持续维护的作品。</p>
         <div class="cta-row">
           <a class="btn btn-primary btn-lg" href="#about">了解工作室</a>
           <a class="btn btn-ghost btn-lg" href="https://github.com/Copfire-Studio" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5 3.3 9.3 7.8 10.8.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.4-1.3-1.8-1.3-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.5-1.5 7.8-5.8 7.8-10.8C23.5 5.7 18.3.5 12 .5z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 015.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg>
             GitHub 组织
           </a>
         </div>
         <ul class="meta-row">
-          <li>独立开发</li>
-          <li>Android · AI 工具</li>
-          <li>作品全部 MIT 开源</li>
-          <li>源码公开可自建</li>
+          <li>Minecraft 服务端插件</li>
+          <li>Web 全栈开发</li>
+          <li>开源与分享</li>
+          <li>长期投入 · 持续打磨</li>
         </ul>
       </div>
     </section>
 
-    <!-- 关于工作室 -->
-    <section id="about">
+    <section class="section" id="about">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="eyebrow">About</div>
-          <h2>关于 Copfire Studio</h2>
-          <p>一个人的工作室，做的东西不多，但每一处都自己写、自己用。</p>
+          <span class="eyebrow">ABOUT US</span>
+          <h2>关于工作室</h2>
+          <p>以火为名，以码筑界 — Code with fire. Build with care.</p>
         </div>
         <div class="about-grid">
           <article class="card reveal about-text">
             <h3>我们是谁</h3>
-            <p>Copfire Studio 是一个独立的 Android 开发工作室，偏好纯 Java、手写布局和零依赖的构建脚本。我们把精力放在少数几款自己每天都在用的工具上，愿意为一个细节反复改到满意。</p>
-            <p>我们对工具的期待很简单：装包要小、启动要快、数据在自己手里、出了问题能看源码。为了做到这些，我们宁愿自己多写一点，也不把关键部分交给黑盒。</p>
-            <p>工作室的作品都以 MIT 协议开源：源码、构建脚本和签名流程都摆在 GitHub 上。任何人都可以自己构建、自己改，也可以直接提 issue 或 PR 参与进来。</p>
+            <p>Copfire Studio 是一家由热情驱动的小型工作室。我们因共同兴趣而走到一起，由一个问题、一个点子开始，把想法一步步做成能跑起来的东西。</p>
+            <p>我们专注于 <b>Minecraft 服务端插件</b> 与 <b>Web 全栈开发</b>：既有跑在服务器里、和玩家日常打交道的插件，也有从界面到服务端完整自己写的 Web 项目。</p>
+            <p>我们不以短期回报为导向，更重视长期投入与持续打磨，并乐于通过开源与分享，与社区共同成长。</p>
           </article>
-          <div class="grid principles-mini">
+          <div class="principles-mini grid grid-2">
             <article class="card reveal">
-              <h3 data-kicker="轻">轻量</h3>
-              <p>纯 Java 手写，不依赖 AndroidX / Kotlin / Gradle，安装包只有几 MB，能用系统 API 解决的绝不引入第三方框架。</p>
+              <h3 data-kicker="火">专注方向</h3>
+              <p>Minecraft 服务端插件、Web 全栈开发，以及我们感兴趣的、能用代码做出来的一切。</p>
             </article>
             <article class="card reveal">
-              <h3 data-kicker="真">透明</h3>
-              <p>源码与构建脚本全部公开，每一版 APK 都有可复现的构建命令，愿意的话可以自己签一个。</p>
+              <h3 data-kicker="码">协作方式</h3>
+              <p>因共同兴趣而协作，小步迭代、持续维护；作品开源，也欢迎社区一起参与。</p>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 原则 -->
-    <section id="principles">
+    <section class="section" id="principles">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="eyebrow">Principles</div>
+          <span class="eyebrow">HOW WE WORK</span>
           <h2>我们在意的事</h2>
-          <p>不多，但会一直坚持。</p>
+          <p>几个简单的原则，决定了我们怎么做东西。</p>
         </div>
         <div class="grid grid-2">
           <article class="card reveal">
-            <h3>做自己会用的工具</h3>
-            <p>每个功能都从自己的需求出发，自己每天用着顺了才发给别人。界面文案全部人工翻译，更新说明不写空话。</p>
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 3 4.5 5.2 4.5 8.5A4.5 4.5 0 0112 16a4.5 4.5 0 01-4.5-4.5C7.5 8.2 9.5 6 12 3z"/><path d="M8 20h8"/></svg></div>
+            <h3>热情驱动</h3>
+            <p>始于共同的兴趣。因为自己也想用、觉得好玩，才会认真把它做出来。</p>
           </article>
           <article class="card reveal">
-            <h3>把可控性交回给你</h3>
-            <p>不绑账号、不绑服务，接口和模型由你选；密钥只保存在本机；数据可导出导入，想搬走随时搬。</p>
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+            <h3>长期投入</h3>
+            <p>不追短期回报，愿意花时间反复打磨，让作品经得住长期使用。</p>
           </article>
           <article class="card reveal">
-            <h3>开源，接受挑刺</h3>
-            <p>MIT 协议、源码全公开，问题提 issue、想法提 PR。看得到代码，才谈得上信任。</p>
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19c4-1 5-4.5 6.5-8.5"/><path d="M9 6a3.5 3.5 0 014.5 4.5"/><path d="M14 17l5-5-3-3-5 5v3h3z"/></svg></div>
+            <h3>开源分享</h3>
+            <p>乐于把源码、思路和经验放出来，通过开源与社区一起成长。</p>
           </article>
           <article class="card reveal">
-            <h3>小步快跑</h3>
-            <p>每个版本都有测试兜底：文案、界面流程和核心逻辑都自动检查，改动虽小也尽量改对。</p>
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="17" r="3"/></svg></div>
+            <h3>可维护</h3>
+            <p>作品要可运行、可使用、可持续维护，而不是做完就丢。</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 在做的事 -->
-    <section id="work">
+    <section class="section" id="work">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="eyebrow">Now</div>
-          <h2>正在做的事</h2>
-          <p>目前精力集中在这一款产品上，以后有新项目也会出现在这里。</p>
+          <span class="eyebrow">PROJECTS</span>
+          <h2>我们在做的项目</h2>
+          <p>工作室的项目会陆续出现在这里。</p>
         </div>
-        <article class="card work-card reveal">
+        <article class="card reveal work-card">
           <div class="work-row">
             <div class="work-logo">
-              <img class="logo-for-dark" src="assets/img/flint-logo-white.png" alt="Flint" width="120" height="52">
-              <img class="logo-for-light" src="assets/img/flint-logo-black.png" alt="Flint" width="120" height="52">
+              <img class="logo-for-dark" src="assets/img/flint-logo-white.png" alt="Flint">
+              <img class="logo-for-light" src="assets/img/flint-logo-black.png" alt="Flint">
             </div>
             <div class="work-main">
-              <div class="work-title">Flint <span class="tag">Android</span><span class="tag">AI Agent</span><span class="tag">MIT 开源</span></div>
-              <p>跑在 Android 上的 AI Agent 客户端：接上 DeepSeek 或任意 OpenAI 兼容接口，读屏点按操作手机、内置 Alpine 终端、长期记忆、MCP 与插件、官方 QQ 机器人，界面支持 58 种语言。</p>
+              <div class="work-title">Flint <span class="tag">Android</span> <span class="tag">AI Agent</span> <span class="tag">MIT</span></div>
+              <p>跑在 Android 上的 AI Agent 客户端（前身 DShAndroid）：无障碍操控手机、内置 Alpine 终端、长期记忆、MCP 与插件、官方 QQ 机器人，界面支持 58 种语言。</p>
             </div>
             <div class="work-actions">
               <a class="btn btn-primary btn-sm" href="https://flint.copfire.com.cn/" target="_blank" rel="noopener">官网</a>
               <a class="btn btn-ghost btn-sm" href="https://github.com/Copfire-Studio/Flint-agent" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-ghost btn-sm" href="https://github.com/Copfire-Studio/Flint-agent/releases" target="_blank" rel="noopener">下载</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/Copfire-Studio/Flint-agent/releases/latest" target="_blank" rel="noopener">下载</a>
             </div>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- 联系 -->
-    <section id="contact">
+    <section class="section" id="contact">
       <div class="wrap">
-        <div class="card contact-card reveal">
+        <div class="contact-card reveal">
           <div>
-            <div class="eyebrow">Contact</div>
-            <h2>有问题、建议，或者想一起做点什么</h2>
-            <p>最直接的方式是来 GitHub 找我们：bug 和想法都可以提 issue，能直接看到、也会被认真处理。</p>
+            <span class="eyebrow">CONTACT</span>
+            <h2>合作与交流</h2>
+            <p>欢迎提交 Issue、Pull Request，或来信交流想法。也可以直接发邮件给我们：<a href="mailto:kekejiang114514@gmail.com">kekejiang114514@gmail.com</a></p>
           </div>
           <div class="cta-row contact-actions">
-            <a class="btn btn-primary" href="https://github.com/Copfire-Studio/Flint-agent/issues" target="_blank" rel="noopener">问题反馈</a>
-            <a class="btn btn-ghost" href="https://github.com/Copfire-Studio" target="_blank" rel="noopener">GitHub 组织主页</a>
+            <a class="btn btn-primary btn-lg" href="mailto:kekejiang114514@gmail.com">发邮件</a>
+            <a class="btn btn-ghost btn-lg" href="https://github.com/Copfire-Studio" target="_blank" rel="noopener">GitHub 组织</a>
           </div>
         </div>
       </div>
@@ -182,18 +185,19 @@
           <img class="for-light" src="assets/img/copfire-logo-dark.png" alt="Copfire Studio" width="203" height="64">
         </a>
         <nav class="footer-links" aria-label="相关链接">
-          <a href="https://flint.copfire.com.cn/" target="_blank" rel="noopener">Flint 官网</a>
-          <a href="https://github.com/Copfire-Studio" target="_blank" rel="noopener">GitHub 组织</a>
-          <a href="https://github.com/Copfire-Studio/Flint-agent/issues" target="_blank" rel="noopener">问题反馈</a>
+          <a href="#about">关于</a>
+          <a href="#work">项目</a>
+          <a href="https://github.com/Copfire-Studio" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:kekejiang114514@gmail.com">邮件</a>
         </nav>
       </div>
       <div class="footer-bottom">
-        <span>© <span id="year">2026</span> <span class="studio">Copfire Studio</span> · 作品以 MIT 协议开源</span>
+        <span>© <span id="year">2026</span> <span class="studio">Copfire Studio</span> · 点燃创意，构建世界</span>
         <span>copfire.com.cn</span>
       </div>
     </div>
   </footer>
 
-  <script src="assets/app.js?v=20261227b"></script>
+  <script src="assets/app.js?v=20261227c"></script>
 </body>
 </html>

@@ -403,3 +403,6 @@ html[data-theme="dark"] .work-logo .logo-for-light { display: none; }
 .work-main p { margin: 8px 0 0; color: var(--text2); font-size: 14.5px; line-height: 1.7; max-width: 720px; }
 .work-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 @media (max-width: 720px) { .work-actions { width: 100%; } }
+
+.hero-en { margin: 6px 0 0; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text3); font-weight: 500; }
+.hero-en + .lede { margin-top: 16px; }
