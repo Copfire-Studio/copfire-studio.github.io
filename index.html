@@ -15,7 +15,7 @@
   <link rel="icon" href="assets/img/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
   <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-  <link rel="stylesheet" href="assets/style.css?v=20261227c">
+  <link rel="stylesheet" href="assets/style.css?v=20261227d">
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
@@ -46,14 +46,19 @@
   </header>
 
   <main id="main">
-    <section class="hero">
+        <section class="hero-poster" aria-label="Copfire Studio 海报">
+      <picture>
+        <source media="(max-width: 760px)" srcset="assets/img/hero-copfire-mobile.jpg?v=1">
+        <img src="assets/img/hero-copfire.jpg?v=1" alt="Copfire Studio" width="1920" height="1080" fetchpriority="high">
+      </picture>
+      <a class="scroll-hint" href="#intro" aria-label="向下滚动查看介绍">
+        <span>向下滚动</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </a>
+    </section>
+    <section class="hero" id="intro">
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="wrap hero-inner">
-        <span class="badge"><span class="dot"></span>Copfire Studio · 独立开发工作室</span>
-        <div class="studio-mark">
-          <img class="logo-for-dark" src="assets/img/copfire-mark-light.png" alt="" width="86" height="86">
-          <img class="logo-for-light" src="assets/img/copfire-mark-dark.png" alt="" width="86" height="86">
-        </div>
         <h1>点燃创意，<br><span class="grad">构建世界</span></h1>
         <p class="hero-en">Ignite ideas. Build worlds.</p>
         <p class="lede">Copfire Studio 是一家由热情驱动的小型工作室，专注于 <b>Minecraft 服务端插件</b> 与 <b>Web 全栈开发</b>。我们因共同兴趣而协作，致力于把创意变成可运行、可使用、可持续维护的作品。</p>
@@ -198,6 +203,6 @@
     </div>
   </footer>
 
-  <script src="assets/app.js?v=20261227c"></script>
+  <script src="assets/app.js?v=20261227d"></script>
 </body>
 </html>

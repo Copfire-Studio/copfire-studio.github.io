@@ -406,3 +406,35 @@ html[data-theme="dark"] .work-logo .logo-for-light { display: none; }
 
 .hero-en { margin: 6px 0 0; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text3); font-weight: 500; }
 .hero-en + .lede { margin-top: 16px; }
+
+/* ---------- 首屏：Copfire 海报（与 Flint 官网同款效果） ---------- */
+.hero-poster {
+  position: relative; width: 100%; overflow: hidden;
+  min-height: calc(100svh - 68px); background: #07070a;
+  display: flex; align-items: flex-end; justify-content: center;
+}
+.hero-poster picture { position: absolute; inset: 0; display: block; }
+.hero-poster img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: 50% 50%;
+}
+.hero-poster::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(7, 7, 10, 0.25) 0%, rgba(7, 7, 10, 0) 30%, rgba(7, 7, 10, 0.55) 84%, var(--bg) 100%);
+}
+html[data-theme="light"] .hero-poster::after {
+  background: linear-gradient(180deg, rgba(255, 250, 245, 0.08) 0%, rgba(255, 250, 245, 0) 30%, rgba(255, 250, 245, 0.5) 86%, var(--bg) 100%);
+}
+.scroll-hint {
+  position: relative; z-index: 1; margin-bottom: 24px;
+  display: inline-flex; flex-direction: column; align-items: center; gap: 4px;
+  color: rgba(255, 255, 255, 0.78); font-size: 12.5px; letter-spacing: 0.16em; text-decoration: none;
+  animation: hintFloat 2.2s ease-in-out infinite;
+}
+.scroll-hint svg { width: 18px; height: 18px; }
+@keyframes hintFloat { 0%, 100% { transform: translateY(0); opacity: 0.8; } 50% { transform: translateY(5px); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .scroll-hint { animation: none; } }
+@media (max-width: 760px) {
+  .hero-poster { height: calc(100vh - 62px); height: calc(100svh - 62px); min-height: 0; }
+  .hero-poster img { object-position: center; }
+}
