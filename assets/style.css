@@ -149,13 +149,6 @@ html[data-theme="light"] .ico-moon { display: block; }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; overflow: hidden; padding: 88px 0 56px; }
-.hero-glow {
-  position: absolute; inset: -20% -10% auto -10%; height: 760px; pointer-events: none;
-  background:
-    radial-gradient(42% 52% at 24% 32%, var(--glow-a), transparent 70%),
-    radial-gradient(40% 48% at 78% 18%, var(--glow-b), transparent 72%);
-  filter: blur(6px);
-}
 .hero-inner { position: relative; text-align: center; }
 .badge {
   display: inline-flex; align-items: center; gap: 8px;
@@ -167,10 +160,7 @@ html[data-theme="light"] .ico-moon { display: block; }
   margin: 22px auto 0; max-width: 860px;
   font-size: clamp(32px, 5.4vw, 58px); line-height: 1.16; letter-spacing: -0.02em; font-weight: 800;
 }
-.grad {
-  background: linear-gradient(100deg, var(--flame-1), var(--flame-2) 45%, var(--flame-3));
-  -webkit-background-clip: text; background-clip: text; color: transparent;
-}
+.grad { color: var(--accent); }
 .lede { margin: 20px auto 0; max-width: 700px; color: var(--text2); font-size: clamp(15px, 1.7vw, 18px); }
 .cta-row { margin-top: 30px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .meta-row {
@@ -265,10 +255,7 @@ section { padding: 72px 0; }
 
 /* 下载区 */
 .download-card {
-  background:
-    radial-gradient(60% 120% at 12% 0%, rgba(255, 122, 47, 0.14), transparent 60%),
-    radial-gradient(50% 100% at 92% 10%, var(--glow-b), transparent 65%),
-    var(--panel);
+  background: var(--panel);
   border: 1px solid var(--border); border-radius: var(--radius-panel);
   padding: clamp(26px, 4vw, 44px); box-shadow: var(--shadow);
   display: flex; gap: 28px; align-items: center; justify-content: space-between; flex-wrap: wrap;
@@ -375,10 +362,7 @@ html[data-theme="dark"] .project-logo .logo-for-light { display: none; }
 
 .contact-card {
   display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
-  background:
-    radial-gradient(55% 120% at 8% 0%, rgba(255, 122, 47, 0.12), transparent 60%),
-    radial-gradient(45% 100% at 95% 10%, var(--glow-b), transparent 65%),
-    var(--panel);
+  background: var(--panel);
   padding: clamp(24px, 3.6vw, 40px); border-radius: var(--radius-panel);
 }
 .contact-card h2 { margin: 8px 0 0; font-size: clamp(21px, 2.6vw, 28px); letter-spacing: -0.01em; }
