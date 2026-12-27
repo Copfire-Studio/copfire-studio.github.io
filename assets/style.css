@@ -414,6 +414,10 @@ html[data-theme="dark"] .work-logo .logo-for-light { display: none; }
   display: flex; align-items: flex-end; justify-content: center;
 }
 .hero-poster picture { position: absolute; inset: 0; display: block; }
+.hero-poster .poster-light { display: none; }
+html[data-theme="light"] .hero-poster .poster-dark { display: none; }
+html[data-theme="light"] .hero-poster .poster-light { display: block; }
+html[data-theme="light"] .scroll-hint { color: rgba(28, 21, 16, 0.68); }
 .hero-poster img {
   position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: cover; object-position: 50% 50%;

@@ -15,7 +15,7 @@
   <link rel="icon" href="assets/img/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
   <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-  <link rel="stylesheet" href="assets/style.css?v=20261227d">
+  <link rel="stylesheet" href="assets/style.css?v=20261227e">
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
@@ -47,9 +47,13 @@
 
   <main id="main">
         <section class="hero-poster" aria-label="Copfire Studio 海报">
-      <picture>
-        <source media="(max-width: 760px)" srcset="assets/img/hero-copfire-mobile.jpg?v=1">
-        <img src="assets/img/hero-copfire.jpg?v=1" alt="Copfire Studio" width="1920" height="1080" fetchpriority="high">
+      <picture class="poster-dark">
+        <source media="(max-width: 760px)" srcset="assets/img/hero-copfire-mobile.jpg?v=2">
+        <img src="assets/img/hero-copfire.jpg?v=2" alt="Copfire Studio" width="1920" height="1080" fetchpriority="high">
+      </picture>
+      <picture class="poster-light">
+        <source media="(max-width: 760px)" srcset="assets/img/hero-copfire-mobile-light.jpg?v=1">
+        <img src="assets/img/hero-copfire-light.jpg?v=1" alt="Copfire Studio" width="1920" height="1080">
       </picture>
       <a class="scroll-hint" href="#intro" aria-label="向下滚动查看介绍">
         <span>向下滚动</span>
@@ -203,6 +207,6 @@
     </div>
   </footer>
 
-  <script src="assets/app.js?v=20261227d"></script>
+  <script src="assets/app.js?v=20261227e"></script>
 </body>
 </html>
